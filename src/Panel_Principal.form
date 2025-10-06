@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form xmlns="http://www.intellij.com/uidesigner/form/" version="1" bind-to-class="Panel_Principal">
+  <grid id="27dc6" binding="panelPrincipal" layout-manager="BorderLayout" hgap="0" vgap="0">
+    <constraints>
+      <xy x="20" y="20" width="1879" height="743"/>
+    </constraints>
+    <properties>
+      <background color="-5121"/>
+    </properties>
+    <border type="none"/>
+    <children>
+      <grid id="3c537" binding="menu" layout-manager="FlowLayout" hgap="5" vgap="5" flow-align="1">
+        <constraints border-constraint="West"/>
+        <properties>
+          <background color="-12828344"/>
+          <foreground color="-5121"/>
+          <preferredSize width="210" height="7000"/>
+        </properties>
+        <border type="none"/>
+        <children>
+          <component id="1d11c" class="javax.swing.JLabel">
+            <constraints/>
+            <properties>
+              <icon value="resource/sombrero.png"/>
+              <text value=""/>
+            </properties>
+          </component>
+          <component id="4930" class="javax.swing.JLabel">
+            <constraints/>
+            <properties>
+              <font name="Arial" size="26" style="1"/>
+              <foreground color="-1"/>
+              <text value="TecNM"/>
+            </properties>
+          </component>
+          <component id="c5012" class="javax.swing.JSeparator">
+            <constraints/>
+            <properties>
+              <background color="-12828344"/>
+              <foreground color="-12828344"/>
+              <preferredSize width="195" height="1"/>
+            </properties>
+          </component>
+          <component id="73646" class="javax.swing.JLabel">
+            <constraints/>
+            <properties>
+              <icon value="resource/instructor.png"/>
+              <maximumSize width="32" height="32"/>
+              <minimumSize width="32" height="32"/>
+              <text value=""/>
+            </properties>
+          </component>
+          <component id="27720" class="javax.swing.JButton" binding="instructoresButton" default-binding="true">
+            <constraints/>
+            <properties>
+              <borderPainted value="false"/>
+              <contentAreaFilled value="false"/>
+              <foreground color="-1"/>
+              <text value="Instructores"/>
+            </properties>
+          </component>
+          <component id="bdc91" class="javax.swing.JSeparator">
+            <constraints/>
+            <properties>
+              <background color="-6908266"/>
+              <foreground color="-14604757"/>
+              <preferredSize width="195" height="1"/>
+            </properties>
+          </component>
+          <component id="cd773" class="javax.swing.JLabel">
+            <constraints/>
+            <properties>
+              <icon value="resource/curso.png"/>
+              <maximumSize width="32" height="32"/>
+              <minimumSize width="32" height="32"/>
+              <text value=""/>
+            </properties>
+          </component>
+          <component id="171e6" class="javax.swing.JButton" binding="cursosButton" default-binding="true">
+            <constraints/>
+            <properties>
+              <borderPainted value="false"/>
+              <contentAreaFilled value="false"/>
+              <foreground color="-1"/>
+              <text value="Cursos"/>
+            </properties>
+          </component>
+          <component id="51c3b" class="javax.swing.JSeparator">
+            <constraints/>
+            <properties>
+              <background color="-6908266"/>
+              <foreground color="-14604757"/>
+              <preferredSize width="195" height="1"/>
+            </properties>
+          </component>
+          <component id="3192" class="javax.swing.JLabel">
+            <constraints/>
+            <properties>
+              <icon value="resource/asistencias.png"/>
+              <maximumSize width="32" height="32"/>
+              <minimumSize width="32" height="32"/>
+              <text value=""/>
+            </properties>
+          </component>
+          <component id="4c868" class="javax.swing.JButton" binding="asistenciasButton" default-binding="true">
+            <constraints/>
+            <properties>
+              <borderPainted value="false"/>
+              <contentAreaFilled value="false"/>
+              <foreground color="-1"/>
+              <text value="Asistencias"/>
+            </properties>
+          </component>
+          <component id="c2dc9" class="javax.swing.JSeparator">
+            <constraints/>
+            <properties>
+              <background color="-6908266"/>
+              <foreground color="-14604757"/>
+              <preferredSize width="195" height="1"/>
+            </properties>
+          </component>
+          <vspacer id="da4f6">
+            <constraints/>
+          </vspacer>
+        </children>
+      </grid>
+      <grid id="63ce3" binding="panel_Central" custom-create="true" layout-manager="CardLayout" hgap="0" vgap="0">
+        <constraints border-constraint="Center"/>
+        <properties>
+          <background color="-1"/>
+          <foreground color="-1"/>
+        </properties>
+        <border type="none"/>
+        <children>
+          <grid id="d85f3" binding="panel_central1" layout-manager="BorderLayout" hgap="0" vgap="0">
+            <constraints>
+              <card name="Card1"/>
+            </constraints>
+            <properties>
+              <background color="-1"/>
+              <foreground color="-1"/>
+            </properties>
+            <border type="none"/>
+            <children>
+              <grid id="d3fed" binding="barra_superior" custom-create="true" layout-manager="BorderLayout" hgap="0" vgap="0">
+                <constraints border-constraint="North"/>
+                <properties>
+                  <background color="-986896"/>
+                </properties>
+                <border type="none"/>
+                <children>
+                  <component id="427df" class="javax.swing.JLabel">
+                    <constraints border-constraint="West"/>
+                    <properties>
+                      <icon value="resource/imagenTecnm.png"/>
+                      <text value=""/>
+                    </properties>
+                  </component>
+                  <component id="9f595" class="javax.swing.JLabel">
+                    <constraints border-constraint="East"/>
+                    <properties>
+                      <icon value="resource/logomenu.png"/>
+                      <text value=""/>
+                    </properties>
+                  </component>
+                </children>
+              </grid>
+            </children>
+          </grid>
+          <grid id="f7af8" binding="panel2" layout-manager="GridLayoutManager" row-count="1" column-count="1" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+            <margin top="0" left="0" bottom="0" right="0"/>
+            <constraints>
+              <card name="Card2"/>
+            </constraints>
+            <properties>
+              <background color="-10201626"/>
+            </properties>
+            <border type="none"/>
+            <children/>
+          </grid>
+          <grid id="3459a" binding="panel_central3" layout-manager="GridLayoutManager" row-count="1" column-count="1" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+            <margin top="0" left="0" bottom="0" right="0"/>
+            <constraints>
+              <card name="Card3"/>
+            </constraints>
+            <properties>
+              <background color="-5337380"/>
+            </properties>
+            <border type="none"/>
+            <children/>
+          </grid>
+        </children>
+      </grid>
+    </children>
+  </grid>
+</form>
